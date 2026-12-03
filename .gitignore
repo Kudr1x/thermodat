@@ -2,3 +2,7 @@
 .idea
 include
 lib
+__pycache__/
+*.pyc
+test/
+patch_caddy.py
